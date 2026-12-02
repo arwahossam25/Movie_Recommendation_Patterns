@@ -10,7 +10,7 @@ MOVIE ASSOCIATION PROJECT - FILES:
 2) Movie_Association_Project_Report.pdf
    Report containing methodology, actual results from the supplied MovieLens files, evaluation and rubric coverage.
 
-3)Original dataset/
+3) Original dataset/
    containing the whole dataset from "movielens.com".
 
 4) association_outputs/
